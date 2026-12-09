@@ -159,7 +159,7 @@ html[dir=rtl] .toast{transform:translateX(50%)}
     <p class="role"><span class="en">Professor of Computer Science and former Vice-Chancellor of Al-Neelain University, Khartoum, Sudan. Research in numerical computing and collocation methods, information security and cryptography, and the use of computing for national development.</span><span class="ar">أستاذ علوم الحاسوب ومدير جامعة النيلين الأسبق، الخرطوم، السودان. يعمل في أبحاث الحوسبة العددية وطرق التجميع (Collocation)، وأمنية المعلومات والتشفير، وتوظيف الحاسوب في التنمية الوطنية.</span></p>
     <div class="chips">
      <a href="https://scholar.google.com/citations?user=RJ2beyEAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 10l11 7 9-5.7V18h2v-8z" fill="currentColor"/><path d="M6 14v4c0 1.7 2.7 3 6 3s6-1.3 6-3v-4l-6 3.8z" fill="currentColor"/></svg>Google Scholar</a>
-     <a href="cv.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z M14 2v6h6 M12 11v7 M9 15l3 3 3-3" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span></a>
+     <a href="cv-en.pdf" data-cv target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z M14 2v6h6 M12 11v7 M9 15l3 3 3-3" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span></a>
      <a href="#books"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="en">Books on information security</span><span class="ar">مؤلفات في أمنية المعلومات</span></a>
     </div>
    </div>
@@ -249,7 +249,7 @@ html[dir=rtl] .toast{transform:translateX(50%)}
   <p style="margin:8px 0 0;color:#e2ece8"><span class="en">For academic collaboration, supervision, examination and consultation.</span><span class="ar">للتعاون الأكاديمي والإشراف والتحكيم والاستشارات.</span></p>
   <div class="row">
    <div><small>Google Scholar</small><a class="v" href="https://scholar.google.com/citations?user=RJ2beyEAAAAJ&amp;hl=en">Awad Hagali Ahmed</a></div>
-   <div><small><span class="en">Curriculum vitae</span><span class="ar">السيرة الذاتية</span></small><a class="v" href="cv.pdf" target="_blank" rel="noopener"><span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span></a></div>
+   <div><small><span class="en">Curriculum vitae</span><span class="ar">السيرة الذاتية</span></small><a class="v" href="cv-en.pdf" data-cv target="_blank" rel="noopener"><span class="en">Download CV (PDF)</span><span class="ar">تحميل السيرة الذاتية (PDF)</span></a></div>
    <div><small><span class="en">Affiliation</span><span class="ar">جهة العمل</span></small><span class="v"><span class="en">Al-Neelain University, Khartoum, Sudan</span><span class="ar">جامعة النيلين، الخرطوم، السودان</span></span></div>
   </div>
  </div>
@@ -263,29 +263,29 @@ const T=(en,ar)=>({en,ar});
 const SCH="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RJ2beyEAAAAJ&citation_for_view=RJ2beyEAAAAJ:";
 /* k: j journal, c conference, t thesis, r report/study ; g: Google Scholar id ; c: citations on Scholar */
 const PUBS=[
-{y:2014,t:"Cloud computing versus in-house clusters: a comparative study",a:"O.M.O. Awad, A.M.A. Artoli, A.H.A. Ahmed",v:"2014 World Congress on Computer Applications and Information Systems (WCCAIS)",k:"c",g:"UeHWp8X0CEIC",n:7},
-{y:2014,t:"Stochastic Simulation Efficiency of Parallel CFD Solver on Elastic Cloud Environment",a:"O.M.O. Awad, A.H.A. Ahmed, A.M.A. Artoli",v:"Blue Eyes Intelligence Engineering & Sciences Publication",k:"j",g:"zYLM7Y9cAGgC"},
-{y:2013,t:"Intelligent system for selecting optimum instructional style(s) based on fuzzy logic to develop a courseware (ISSIDC)",a:"M.F. Elhag, A.H.A. Ahmed",v:"2013 International Conference on Computing, Electrical and Electronic Engineering (ICCEEE)",k:"c",g:"LkGwnXOMwfcC",n:2},
+{y:2014,t:"Cloud computing versus in-house clusters: a comparative study",a:"O.M.O. Awad, A.M.A. Artoli, A.H.A. Ahmed",v:"2014 World Congress on Computer Applications and Information Systems (WCCAIS)",u:"https://ieeexplore.ieee.org/document/6916556",k:"c",g:"UeHWp8X0CEIC",n:7},
+{y:2014,t:"Stochastic Simulation Efficiency of Parallel CFD Solver on Elastic Cloud Environment",a:"O.M.O. Awad, A.H.A. Ahmed, A.M.A. Artoli",v:"Blue Eyes Intelligence Engineering & Sciences Publication",u:"https://www.researchgate.net/publication/351250620_Stochastic_Simulation_Efficiency_of_Parallel_CFD_Solver_on_Elastic_Cloud_Environment",k:"j",g:"zYLM7Y9cAGgC"},
+{y:2013,t:"Intelligent system for selecting optimum instructional style(s) based on fuzzy logic to develop a courseware (ISSIDC)",a:"M.F. Elhag, A.H.A. Ahmed",v:"2013 International Conference on Computing, Electrical and Electronic Engineering (ICCEEE)",u:"https://ieeexplore.ieee.org/document/6633993",k:"c",g:"LkGwnXOMwfcC",n:2},
 {y:2013,t:"تصميم نموذج لحل مشكلة تداخل المسارات الرعوية مع المشاريع الزراعية في ولاية القضارف",a:"عوض حاج علي، مندور محمد إبراهيم محمد",v:"White Nile Journal for Studies and Research, pp. 7–16",k:"j",g:"4JMBOYKVnBMC"},
-{y:2010,t:"WEP and WPA Improvement",a:"M. ElGili, S.A. Talab, A.H. Ali",v:"Wireless Sensor Network, Vol. 2, No. 3, pp. 239–242",k:"j",g:"-f6ydRqryjwC",n:3},
+{y:2010,t:"WEP and WPA Improvement",a:"M. ElGili, S.A. Talab, A.H. Ali",v:"Wireless Sensor Network, Vol. 2, No. 3, pp. 239–242",u:"https://doi.org/10.4236/wsn.2010.23032",k:"j",g:"-f6ydRqryjwC",n:3},
 {y:2010,t:"منظومة مجتمع المعرفة ودورها في الحوكمة الراشدة والديمقراطية وتحقيق الأمن الشامل",a:"عوض حاج علي أحمد",v:"Naif Arab University for Security Sciences",k:"r",g:"hqOjcs7Dif8C"},
-{y:2009,t:"WEP and WPA Improvement",a:"M. ElGili, A.H. Ali, S.A. Talab",v:"Computer Sciences and Telecommunications, pp. 154–160",k:"c",g:"_Qo2XoVZTnwC"},
+{y:2009,t:"WEP and WPA Improvement",a:"M. ElGili, A.H. Ali, S.A. Talab",v:"Computer Sciences and Telecommunications, pp. 154–160",u:"https://pdfs.semanticscholar.org/6be0/9c24f3da048f27865d8c5a5e351dfff83cdc.pdf",k:"c",g:"_Qo2XoVZTnwC"},
 {y:2008,t:"The Knowledge Society Model and its Role in Supporting National Income and Comprehensive Peace and Security (with some indications to the Arab world status quo)",a:"A.H.A. Ahmed",v:"Sudan University of Science & Technology",k:"r",g:"WF5omc3nYNoC",n:1},
-{y:2001,t:"The residual and the error for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 25, No. 12, pp. 803–812",k:"j",g:"9yKSN-GCB0IC",n:1},
+{y:2001,t:"The residual and the error for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 25, No. 12, pp. 803–812",u:"https://doi.org/10.1155/S0161171201003490",k:"j",g:"9yKSN-GCB0IC",n:1},
 {y:2000,t:"نظام آلي مرن للمعالجة الإحصائية لنتائج الطلاب",a:"عوض حاج علي، السماني عبدالمطلب",v:"مجلة حوض النيل، المجلد 2، العدد 13، ص 142–148",k:"j",g:"IWHjjKOFINEC"},
-{y:1999,t:"Implementation and comparison of Brown algorithm with analytical partial derivatives for boundary value problems",a:"A.H. Ahmed",v:"International Journal of Computer Mathematics, Vol. 72, No. 2, pp. 181–187",k:"j",g:"2osOgNQ5qMEC",n:1},
-{y:1998,t:"Improved implementations of adaptive algorithms in collocation for boundary value problems",a:"A.H. Ahmed",v:"International Journal of Computer Mathematics, Vol. 66, No. 3–4, pp. 267–275",k:"j",g:"qjMakFHDy7sC",n:1},
-{y:1998,t:"Computable error bounds with improved applicability conditions for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 21, No. 2, pp. 375–379",k:"j",g:"d1gkVwhDpl0C"},
-{y:1997,t:"واقع استخدام الحواسيب في السودان وملاءمة الحاسوب الدقيق للبيئة السودانية",a:"عوض حاج علي أحمد",v:"دراسة",k:"r",g:"roLk4NBRz8UC"},
-{y:1995,t:"Computable error bounds for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 18, No. 1, pp. 89–96",k:"j",g:"ufrVoPGSRksC",n:1},
+{y:1999,t:"Implementation and comparison of Brown algorithm with analytical partial derivatives for boundary value problems",a:"A.H. Ahmed",v:"International Journal of Computer Mathematics, Vol. 72, No. 2, pp. 181–187",u:"https://doi.org/10.1080/00207169908804844",k:"j",g:"2osOgNQ5qMEC",n:1},
+{y:1998,t:"Improved implementations of adaptive algorithms in collocation for boundary value problems",a:"A.H. Ahmed",v:"International Journal of Computer Mathematics, Vol. 66, No. 3–4, pp. 267–275",u:"https://doi.org/10.1080/00207169808804640",k:"j",g:"qjMakFHDy7sC",n:1},
+{y:1998,t:"Computable error bounds with improved applicability conditions for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 21, No. 2, pp. 375–379",u:"https://doi.org/10.1155/S0161171298000519",k:"j",g:"d1gkVwhDpl0C"},
+{y:1997,t:"واقع استخدام الحواسيب في السودان وملاءمة الحاسوب الدقيق للبيئة السودانية",a:"عوض حاج علي أحمد",v:"دراسة",u:"https://dspace.iua.edu.sd/handle/123456789/1355",k:"r",g:"roLk4NBRz8UC"},
+{y:1995,t:"Computable error bounds for collocation methods",a:"A.H. Ahmed",v:"International Journal of Mathematics and Mathematical Sciences, Vol. 18, No. 1, pp. 89–96",u:"https://doi.org/10.1155/S0161171295000123",k:"j",g:"ufrVoPGSRksC",n:1},
 {y:1995,t:"إدخال مفاهيم الحاسب الآلي في مراحل التعليم العام",a:"عوض حاج علي أحمد",v:"Journal of Faculty of Education, Vol. 2, No. 2",k:"j",g:"Se3iqnhoufwC"},
-{y:1991,t:"Mesh selection in collocation for boundary value problems",a:"K. Wright, A.H.A. Ahmed, A.H. Seleman",v:"IMA Journal of Numerical Analysis, Vol. 11, No. 1, pp. 7–20",k:"j",g:"Tyk-4Ss8FVUC",n:20},
-{y:1990,t:"Asymptotic properties of collocation projection norms",a:"A.H.A. Ahmed",v:"Computers & Mathematics with Applications, Vol. 19, No. 4, pp. 45–50",k:"j",g:"YsMSGLbcyi4C",n:2},
+{y:1991,t:"Mesh selection in collocation for boundary value problems",a:"K. Wright, A.H.A. Ahmed, A.H. Seleman",v:"IMA Journal of Numerical Analysis, Vol. 11, No. 1, pp. 7–20",u:"https://academic.oup.com/imajna/article-abstract/11/1/7/659118",k:"j",g:"Tyk-4Ss8FVUC",n:20},
+{y:1990,t:"Asymptotic properties of collocation projection norms",a:"A.H.A. Ahmed",v:"Computers & Mathematics with Applications, Vol. 19, No. 4, pp. 45–50",u:"https://www.sciencedirect.com/science/article/pii/0898122190901368",k:"j",g:"YsMSGLbcyi4C",n:2},
 {y:1989,t:"الحاسب الآلي وأولويات التطبيق في التنمية بالسودان",a:"عوض حاج علي أحمد",v:"Journal of Sudanese Studies, Vol. 19, No. 1–2",k:"j",g:"UebtZRa9Y70C"},
 {y:1988,t:"The Brown method with explicit partial derivatives for the solution of the nonlinear equations involved in boundary value problems",a:"A.H.A. Ahmed",v:"Sudan Journal of Science, Vol. 3, No. 8",k:"j",g:"hC7cP41nSMkC"},
-{y:1986,t:"Error estimation for collocation solution of linear ordinary differential equations",a:"A.H. Ahmed, K. Wright",v:"Computers & Mathematics with Applications, Vol. 12, No. 5–6, pp. 1053–1059",k:"j",g:"u-x6o8ySG0sC",n:13},
-{y:1985,t:"Further asymptotic properties of collocation matrix norms",a:"A.H. Ahmed, K. Wright",v:"IMA Journal of Numerical Analysis, Vol. 5, No. 2, pp. 235–246",k:"j",g:"eQOLeE2rZwMC",n:8},
-{y:1981,t:"Collocation algorithms and error analysis for approximate solutions of ordinary differential equations",a:"A.H.A. Ahmed",v:"PhD thesis, Newcastle University",k:"t",g:"u5HHmVD_uO8C",n:7}];
+{y:1986,t:"Error estimation for collocation solution of linear ordinary differential equations",a:"A.H. Ahmed, K. Wright",v:"Computers & Mathematics with Applications, Vol. 12, No. 5–6, pp. 1053–1059",u:"https://www.sciencedirect.com/science/article/pii/0898122186902300",k:"j",g:"u-x6o8ySG0sC",n:13},
+{y:1985,t:"Further asymptotic properties of collocation matrix norms",a:"A.H. Ahmed, K. Wright",v:"IMA Journal of Numerical Analysis, Vol. 5, No. 2, pp. 235–246",u:"https://academic.oup.com/imajna/article-abstract/5/2/235/775152",k:"j",g:"eQOLeE2rZwMC",n:8},
+{y:1981,t:"Collocation algorithms and error analysis for approximate solutions of ordinary differential equations",a:"A.H.A. Ahmed",v:"PhD thesis, Newcastle University",u:"https://hdl.handle.net/10443/1978",k:"t",g:"u5HHmVD_uO8C",n:7}];
 const KD={j:T("Journal","مجلة"),c:T("Conference","مؤتمر"),t:T("PhD thesis","أطروحة دكتوراه"),r:T("Study","دراسة")};
 const FIL=[["all",T("All","الكل")],["j",T("Journals","المجلات")],["c",T("Conferences","المؤتمرات")],["r",T("Studies and thesis","الدراسات والأطروحة")]];
 const TAGS=[T("Numerical analysis and scientific computing","التحليل العددي والحوسبة العلمية"),T("Collocation methods for differential equations","طرق التجميع للمعادلات التفاضلية"),T("Information security and cryptography","أمنية المعلومات والتشفير"),T("Authentication and digital signatures","إثبات الشخصية والتواقيع الرقمية"),T("Wireless network security","أمن الشبكات اللاسلكية"),T("Cloud and parallel computing","الحوسبة السحابية والمتوازية"),T("Official statistics and censuses","الإحصاءات الرسمية والتعدادات"),T("Knowledge society and ICT for development","مجتمع المعرفة وتقنية المعلومات للتنمية")];
@@ -340,12 +340,13 @@ const scale=()=>{
 const pubs=()=>{
  const q=$("q").value.trim().toLowerCase();
  const list=PUBS.filter(p=>(F=="all"||(F=="r"?(p.k=="r"||p.k=="t"):p.k==F))&&(!q||(p.t+" "+p.v+" "+p.a).toLowerCase().includes(q)));
- $("pubs").innerHTML=list.length?list.map(p=>{const i=PUBS.indexOf(p);return `<li class="pub"><span class="yr">${p.y}</span><div><h3 dir="auto">${esc(p.t)}</h3><p dir="auto">${esc(p.a)}</p><p dir="auto">${esc(p.v)} · <a href="${SCH}${esc(p.g)}">Google Scholar</a></p><span class="badge">${esc(KD[p.k][L])}</span>${p.n?`<span class="badge ct">${L=="ar"?`استشهادات: ${p.n}`:`Cited by ${p.n}`}</span>`:""}</div><button type="button" class="cite" data-i="${i}">${L=="ar"?"نسخ المرجع":"Copy citation"}</button></li>`}).join(""):`<li class="empty">${L=="ar"?"لا توجد نتائج مطابقة.":"No matching publications."}</li>`;
+ $("pubs").innerHTML=list.length?list.map(p=>{const i=PUBS.indexOf(p);return `<li class="pub"><span class="yr">${p.y}</span><div><h3 dir="auto">${esc(p.t)}</h3><p dir="auto">${esc(p.a)}</p><p dir="auto">${esc(p.v)} · ${p.u?`<a href="${esc(p.u)}" target="_blank" rel="noopener">${L=="ar"?"رابط البحث":"View paper"}</a> · `:""}<a href="${SCH}${esc(p.g)}" target="_blank" rel="noopener">Google Scholar</a></p><span class="badge">${esc(KD[p.k][L])}</span>${p.n?`<span class="badge ct">${L=="ar"?`استشهادات: ${p.n}`:`Cited by ${p.n}`}</span>`:""}</div><button type="button" class="cite" data-i="${i}">${L=="ar"?"نسخ المرجع":"Copy citation"}</button></li>`}).join(""):`<li class="empty">${L=="ar"?"لا توجد نتائج مطابقة.":"No matching publications."}</li>`;
  $("filters").innerHTML=FIL.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${F==f[0]}">${esc(f[1][L])}</button>`).join("");
 };
 const books=()=>{$("booklist").innerHTML=BOOKS.map(b=>`<article class="book"><span class="kind">${esc(b.k[L])}</span><h3 dir="rtl">${esc(b.t)}</h3><p>${esc(b.d[L])}</p>${b.c.length?`<ol dir="rtl">${b.c.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>`:""}</article>`).join("")};
 const render=()=>{
  document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-cv]").forEach(a=>a.href=L=="ar"?"cv-ar.pdf":"cv-en.pdf");
  $("b-en").setAttribute("aria-pressed",L=="en");$("b-ar").setAttribute("aria-pressed",L=="ar");
  $("q").placeholder=L=="ar"?"ابحث في العناوين أو المؤلفين أو أوعية النشر":"Search titles, authors or venues";
  $("tags").innerHTML=TAGS.map(t=>`<li>${esc(t[L])}</li>`).join("");
@@ -357,7 +358,7 @@ document.querySelector(".lang").onclick=e=>{const b=e.target.closest("button");i
 $("filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;F=b.dataset.f;pubs()};
 $("q").oninput=pubs;
 $("pubs").onclick=e=>{const b=e.target.closest(".cite");if(!b)return;const p=PUBS[+b.dataset.i];
- copy(`${p.a} (${p.y}). ${p.t}. ${p.v}.`,L=="ar"?"تم نسخ المرجع":"Citation copied")};
+ copy(`${p.a} (${p.y}). ${p.t}. ${p.v}.${p.u?" "+p.u:""}`,L=="ar"?"تم نسخ المرجع":"Citation copied")};
 try{const s=localStorage.getItem("lang");if(s=="ar"||s=="en")L=s}catch(x){}
 render();
 }
